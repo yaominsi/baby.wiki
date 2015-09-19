@@ -1,0 +1,15 @@
+注册接口：
+http://localhost:3000/reg/save
+post
+params:{"regM":{"name":"name","pwd":"pwd","cellPhone":"cellPhone","headImgUrl":"headImgUrl"}}
+
+查找接口：
+http://localhost:3000/reg/{cellPhone}
+get
+params:{"regM":{"name":"name","pwd":"pwd","cellPhone":"cellPhone","headImgUrl":"headImgUrl"}}
+
+
+获取示例模型，mock 数据
+http://localhost:3000/reg/demo
+get
+params:{"regM":{"name":"name","pwd":"pwd","cellPhone":"cellPhone","headImgUrl":"headImgUrl"}}
