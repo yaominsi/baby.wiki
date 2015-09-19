@@ -1,0 +1,10 @@
+登录接口：
+登录验证：
+http://localhost:3000/auth/login
+post
+param:{name:'yaomin.siym',pwd:'pwd'}
+
+模型定义 demo:
+http://localhost:3000/auth/demo
+get
+result:{"loginM":{"name":"baby","pwd":"pwd"}}
