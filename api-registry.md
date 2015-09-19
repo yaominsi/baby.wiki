@@ -4,7 +4,7 @@ post
 params:{"regM":{"name":"name","pwd":"pwd","cellPhone":"cellPhone","headImgUrl":"headImgUrl"}}
 
 查找接口：
-http://localhost:3000/reg/{cellPhone}
+http://localhost:3000/reg/13216125901
 get
 params:{"regM":{"name":"name","pwd":"pwd","cellPhone":"cellPhone","headImgUrl":"headImgUrl"}}
 
