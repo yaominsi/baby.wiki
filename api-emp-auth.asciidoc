@@ -4,6 +4,11 @@
 * post
 * param:{name:'yaomin.siym',pwd:'pwd'}
 
+## 退出接口：
+* http://localhost:3000/emp/auth/logout
+* post
+* param:{userId:'1'}
+
 ### 模型定义 demo:
 * http://localhost:3000/emp/auth/demo
 * get
