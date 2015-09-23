@@ -3,6 +3,7 @@
 * http://localhost:3000/emp/auth/login
 * post
 * param:{name:'yaomin.siym',pwd:'pwd'}
+* response:{userId:12323,success:true,msg:'登录成功'}
 
 ## 退出接口：
 * http://localhost:3000/emp/auth/logout
